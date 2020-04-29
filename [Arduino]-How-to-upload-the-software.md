@@ -28,6 +28,6 @@ Then, press **Upload** button.
 
 Open **Tools > Serial Plotter** to display the temperature graph. If you need detailed values or debug outputs, **Tools > Serial Monitor* can display text messages. The two series of values shows current temperature of the air and the well.
 
-![Serial Plotter](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/serial_monitor.png)
+![Serial Plotter](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/serial_plotter.png)
 
-![Serial Monitor](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/serial_plotter.png)
+![Serial Monitor](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/serial_monitor.png)
