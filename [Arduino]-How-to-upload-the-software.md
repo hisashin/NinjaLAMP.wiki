@@ -22,6 +22,8 @@ Choose the USB port from **Tools > Port** menu and the type of your board from *
 
 Then, press **Upload** button.
 
+![](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/upload_button.png)
+
 # Run
 
 Open **Tools > Serial Plotter** to display the temperature graph. If you need detailed values or debug outputs, **Tools > Serial Monitor* can display text messages.
