@@ -53,6 +53,24 @@ Thermistor airThermistor = {
 };
 ```
 
+* bConstantRangeCount
+* bConstantRanges
+* r0
+* baseTemp
+* place :  Position of the thermistor (See below)
+* useSwitching
+* r : Value of the counter resistor (unit:kOhm) 
+
+Please specify "place" value according to the position of the thermistor. 
+
+THERMISTOR_HIGH_SIDE
+
+![High Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/thermistor_position_high.png)
+
+THERMISTOR_LOW_SIDE
+
+![Low Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/thermistor_position_low.png)
+
 PID constants
 
 ```
