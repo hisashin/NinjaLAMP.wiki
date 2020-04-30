@@ -8,8 +8,6 @@
 | [Female DC Power adapter](https://www.digikey.com/products/en?keywords=1528-1386-ND)      | 1      |   $2.00 |
 | 47k ohm resistor      | 3      |   $0.1 |
 | 1k ohm resistor      | 1      |   $0.1 |
-| 2mm thickness felt or heat resistance sponge(*)      |       |    |
-
-* Cut it to
+| 2mm thickness felt or heat resistance sponge
 - 2x160mm strip to fill gap around tube holder
-- 40x40mm to cover bottom side of heater
+- 40x40mm to cover bottom side of heater      |       |    |
