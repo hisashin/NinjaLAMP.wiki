@@ -18,7 +18,7 @@ const int AIR_THERMISTOR_AIN = A1;
 
 ### Thermistors & resistors
 
-Resistors
+Some thermistors have multiple pairs of B constants and temperature ranges. For such types of thermistors, you can define ranges as arrays of ThermistorRange struct.
 
 ```
 /* Well */
@@ -29,8 +29,8 @@ struct ThermistorRange wellThermistorRanges[3] = {
 };
 Thermistor wellThermistor = { 
   .bConstRangeCount = 3, /* Number of B-constant ranges */
-  .bConstRanges = wellThermistorRanges, 
-  .r0 = 100.0, /* kOhm */
+  .bConstRanges = wellThermistorRanges, /* Pointer to the B-constant ranges array */
+  .r0 = 100.0, /* Resistance at "baseTemp" (kOhm) */
   .baseTemp = 25.0,
   .place = THERMISTOR_LOW_SIDE,
   .useSwitching = false,
@@ -44,8 +44,8 @@ struct ThermistorRange airThermistorRanges[3] = {
 };
 Thermistor airThermistor = { 
   .bConstRangeCount = 3, /* Number of B-constant ranges */
-  .bConstRanges = airThermistorRanges, 
-  .r0 = 100.0, /* kOhm */
+  .bConstRanges = airThermistorRanges,  /* Pointer to the B-constant ranges array */
+  .r0 = 100.0, /* Resistance at "baseTemp" (kOhm) */
   .baseTemp = 25.0,
   .place = THERMISTOR_LOW_SIDE,
   .useSwitching = false,
