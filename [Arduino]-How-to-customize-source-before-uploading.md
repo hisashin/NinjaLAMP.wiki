@@ -53,12 +53,12 @@ Thermistor airThermistor = {
 };
 ```
 
-* bConstantRangeCount
-* bConstantRanges
-* r0
+* bConstantRangeCount : Numbers of B-constant ranges
+* bConstantRanges : Pointer to B-constant ranges (Array of ThermistorRange)
+* r0 : Resistance value at "baseTemp"
 * baseTemp
 * place :  Position of the thermistor (See below)
-* useSwitching
+* useSwitching : For advanced functionalities of switching resistors
 * r : Value of the counter resistor (unit:kOhm) 
 
 Please specify "place" value according to the position of the thermistor. 
