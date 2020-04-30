@@ -83,6 +83,11 @@ Resistance (25℃)(ohm) | B-const(25-50℃)| B-const(25-80℃) | B-const(25-100�
 
 ## PID constants
 
+NinjaLAMP keeps its temperature by [PID control](https://en.wikipedia.org/wiki/PID_controller). PID controller needs 3 constants for proportional, integral and derivative factors. If the temperature often exceeds the target or you find the graph is wavy, please modify the PID constants.
+
+https://en.wikipedia.org/wiki/PID_controller#Loop_tuning
+
+
 ```
 #define WELL_KP (0.11)
 #define WELL_KI (0.5)
