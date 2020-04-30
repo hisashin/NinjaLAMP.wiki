@@ -6,6 +6,10 @@
 | [NXFT15WF104FA2B100](https://www.digikey.com/products/en?keywords=NXFT15WF104FA2B100)      | 2      |   $0.91 |
 | [IRLB3813PBF](https://www.digikey.com/products/en?keywords=IRLB3813PBF)      | 1      |   $1.63 |
 | [Female DC Power adapter](https://www.digikey.com/products/en?keywords=1528-1386-ND)      | 1      |   $2.00 |
-| 2mm thickness felt or heat resistance sponge      |       |    |
 | 47k ohm resistor      | 3      |   $0.1 |
 | 1k ohm resistor      | 1      |   $0.1 |
+| 2mm thickness felt or heat resistance sponge(*)      |       |    |
+
+* Cut it to
+- 2x160mm strip to fill gap around tube holder
+- 40x40mm to cover bottom side of heater
