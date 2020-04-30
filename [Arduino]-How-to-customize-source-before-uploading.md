@@ -63,6 +63,14 @@ Thermistor airThermistor = {
 
 Please specify "place" value according to the position of the thermistor. 
 
+The example above stands for the hardware composition below:
+
+**Thermistors (Well & Air) **
+
+Resistance (25℃)(ohm) | B-const(25-50℃)| B-const(25-80℃) | B-const(25-100℃)
+-|-|-|-
+100k ± 1% | 4250 | 4311 | 4334
+
 THERMISTOR_HIGH_SIDE
 
 ![High Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/thermistor_position_high.png)
