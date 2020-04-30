@@ -87,6 +87,7 @@ NinjaLAMP keeps its temperature by [PID control](https://en.wikipedia.org/wiki/P
 
 https://en.wikipedia.org/wiki/PID_controller#Loop_tuning
 
+Note that reducing overshoots is more important than heating faster because it takes long time to cool the well after it gets too hot.
 
 ```
 #define WELL_KP (0.11)
