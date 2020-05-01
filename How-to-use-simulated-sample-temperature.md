@@ -55,3 +55,6 @@ Pass the two values as the parameters of `NinjaLAMPCore.enableSampleTempSimulati
 ```
 core.enableSampleTempSimulation(HEAT_RESISTANCE_RATIO, TUBE_HEAT_CAPACITY);
 ```
+
+With the temperature simulation feature, NinjaLAMP shows serial output with 5 series of numbers.
+![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/graph_with_sim.png)
