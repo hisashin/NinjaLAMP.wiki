@@ -45,6 +45,8 @@ speed : dT/dt at the first stage of heating the sample
 HEAT_RESISTANCE_RATIO = (sampleTemp-airTemp) / (wellTemp-sampleTemp)
 TUBE_HEAT_CAPACITY = (wellTemp - airTemp) / speed
 
-`#define ENABLE_SAMPLE_TEMP_SIMULATION
+`
+#define ENABLE_SAMPLE_TEMP_SIMULATION
 #define HEAT_RESISTANCE_RATIO 24.0
-#define TUBE_HEAT_CAPACITY 8.0`
+#define TUBE_HEAT_CAPACITY 8.0
+`
