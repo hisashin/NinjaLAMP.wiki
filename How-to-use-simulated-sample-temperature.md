@@ -12,17 +12,17 @@ Prepare two or more tubes and put the same quantity of water as you use in the e
 
 ![Water levels](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/water_levels.jpg)
 
-Now, you are ready to run the NinjaLAMP.
+(TODO: detailed description) Start NinjaLAMP withOUT the heat simulation feature (do not call NinjaLAMPCore.enableSampleTempSimulation function). 
 
 ![Ready!](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/ready0.jpg)
-
-![Ready!](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/ready1.jpg)
 
 ![Start](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_start.png)
 
 ![Heat](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_heating.png)
 
 ![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_stable.png)
+
+![Ready!](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/ready1.jpg)
 
 
 ![Start](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/plot_start.png)
