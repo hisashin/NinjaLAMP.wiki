@@ -12,21 +12,39 @@ Prepare two or more tubes and put the same quantity of water as you use in the e
 
 ![Water levels](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/water_levels.jpg)
 
-(TODO: detailed description) Start NinjaLAMP withOUT the heat simulation feature (do not call NinjaLAMPCore.enableSampleTempSimulation function). 
+(TODO: detailed description) Start NinjaLAMP withOUT the heat simulation feature (do not call NinjaLAMPCore.enableSampleTempSimulation function).
 
 ![Ready!](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/ready0.jpg)
 
+Open the Serial monitor or the Serial plotter of Arduino IDE and wait until the well temperature reaches the target temperature.
+
 ![Start](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_start.png)
-
-![Heat](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_heating.png)
-
-![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_stable.png)
-
-![Ready!](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/ready1.jpg)
-
 
 ![Start](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/plot_start.png)
 
+Then, set the tubes to the well and measure the speed of heating. Note that NinjaLAMP send one line every 0.5 second. You can save the record by capturing the image of Arduino's Serial plotter or copy & paste the output of the Serial monitor.
+
+![Ready!](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/ready1.jpg)
+
+![Heat](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_heating.png)
 ![Heat](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/plot_heating.png)
 
+Then, wait for a while until the air temperature get stable and record the temperature. It is supposed to a bit cooler than the well.
+
+![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_stable.png)
+
+Now you are ready to fix the parameters!
+
 ![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/plot_stable.png)
+
+sampleTemp : Sample's temperature (measured by the air thermistor) after getting stable
+airTemp : Air's temperature measured before heating the well
+wellTemp : Well temperature
+speed : dT/dt at the first stage of heating the sample
+
+HEAT_RESISTANCE_RATIO = (sampleTemp-airTemp) / (wellTemp-sampleTemp)
+TUBE_HEAT_CAPACITY = (wellTemp - airTemp) / speed
+
+`#define ENABLE_SAMPLE_TEMP_SIMULATION
+#define HEAT_RESISTANCE_RATIO 24.0
+#define TUBE_HEAT_CAPACITY 8.0`
