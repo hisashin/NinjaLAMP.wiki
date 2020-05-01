@@ -1,0 +1,1 @@
+![Graph](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/graph.png)
