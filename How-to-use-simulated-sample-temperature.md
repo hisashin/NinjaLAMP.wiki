@@ -1,5 +1,8 @@
 NinjaLAMP has an option to use **simulated temperature of the sample** instead of the measured temperature of the well. To obtain precise result, you need to specify some parameters.
 
+![How it works](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/illustration.png)
+
+
 # Put the air thermistor into a tube
 
 First, remove the air thermistor from the box.
