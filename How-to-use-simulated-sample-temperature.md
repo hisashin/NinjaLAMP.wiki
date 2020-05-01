@@ -33,7 +33,7 @@ Then, wait for a while until the air temperature get stable and record the tempe
 
 ![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_stable.png)
 
-Now you are ready to fix the parameters!
+Now you are ready to fix the parameters! Parameters are 
 
 ![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/plot_stable.png)
 
@@ -45,8 +45,11 @@ speed : dT/dt at the first stage of heating the sample
 HEAT_RESISTANCE_RATIO = (sampleTemp-airTemp) / (wellTemp-sampleTemp)
 TUBE_HEAT_CAPACITY = (wellTemp - airTemp) / speed
 
-`
-#define ENABLE_SAMPLE_TEMP_SIMULATION
-#define HEAT_RESISTANCE_RATIO 24.0
-#define TUBE_HEAT_CAPACITY 8.0
-`
+```
+#define HEAT_RESISTANCE_RATIO 24.0 /* <-- Modify this line */
+#define TUBE_HEAT_CAPACITY 8.0 /* <-- Modify this line */
+```
+
+```
+core.enableSampleTempSimulation(HEAT_RESISTANCE_RATIO, TUBE_HEAT_CAPACITY);
+```
