@@ -16,7 +16,7 @@ Prepare two or more tubes and put the same quantity of water as you use in the e
 
 ![Ready!](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/ready0.jpg)
 
-Open the Serial monitor or the Serial plotter of Arduino IDE and wait until the well temperature reaches the target temperature.
+Open `Tools > Serial Monitor` or `Tools > Serial Plotter` of Arduino IDE and wait until the well temperature reaches the target.
 
 ![Start](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_start.png)
 
@@ -33,7 +33,7 @@ Then, wait for a while until the air temperature get stable and record the tempe
 
 ![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/serial_stable.png)
 
-Now you are ready to fix the parameters! Parameters are 
+Now you are ready to fix the parameters!
 
 ![Stable](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/heat_simulation/plot_stable.png)
 
@@ -49,6 +49,8 @@ TUBE_HEAT_CAPACITY = (wellTemp - airTemp) / speed
 #define HEAT_RESISTANCE_RATIO 24.0 /* <-- Modify this line */
 #define TUBE_HEAT_CAPACITY 8.0 /* <-- Modify this line */
 ```
+
+Pass the two values as the parameters of `NinjaLAMPCore.enableSampleTempSimulation()` function.
 
 ```
 core.enableSampleTempSimulation(HEAT_RESISTANCE_RATIO, TUBE_HEAT_CAPACITY);
