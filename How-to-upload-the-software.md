@@ -10,7 +10,7 @@ You can also just download the ZIP archive and expand it. [Download ZIP](https:/
 
 # Find the directory of Arduino source files
 
-NinjaLAMP's repository contains various editions of NinjaLAMP. The source files of NinjaLAMP Arduino are stored in `NinjaLAMP_Arduino/arduino/NinjaLAMP_Arduino` directory and the main Arduino file is `NinjaLAMP_Arduino/arduino/NinjaLAMP_Arduino/NinjaLAMP_Arduino.ino`. Open it with Arduino IDE.
+NinjaLAMP's repository contains various editions of NinjaLAMP. The source files of NinjaLAMP Arduino are stored in `arduino/NinjaLAMP_Arduino` directory and the main Arduino file is `arduino/NinjaLAMP_Arduino/NinjaLAMP_Arduino.ino`. Open it with Arduino IDE.
 
 # Connect your Arduino board
 
@@ -22,12 +22,12 @@ Choose the USB port from **Tools > Port** menu and the type of your board from *
 
 Then, press **Upload** button.
 
-![](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/upload_button.png)
+![](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/upload_button.png)
 
 # Run
 
 Open **Tools > Serial Plotter** to display the temperature graph. If you need detailed values or debug outputs, **Tools > Serial Monitor* can display text messages. The two series of values shows current temperature of the air and the well.
 
-![Serial Plotter](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/serial_plotter.png)
+![Serial Plotter](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/serial_plotter.png)
 
-![Serial Monitor](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/serial_monitor.png)
+![Serial Monitor](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/serial_monitor.png)
