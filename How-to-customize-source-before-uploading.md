@@ -1,6 +1,6 @@
 # Customization
 
-To customize for your hardware, modify  NinjaLAMP_Arduino/arduino/NinjaLAMP_Arduino/NinjaLAMP_Arduino.ino
+To customize for your hardware, modify  [arduino/NinjaLAMP_Arduino/NinjaLAMP_Arduino.ino](https://github.com/hisashin/NinjaLAMP/blob/master/arduino/NinjaLAMP_Arduino/NinjaLAMP_Arduino.ino)
 
 ## Target temperature
 
