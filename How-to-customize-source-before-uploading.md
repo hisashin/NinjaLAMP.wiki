@@ -65,15 +65,15 @@ Please specify "place" value according to the position of the thermistor.
 
 **THERMISTOR_HIGH_SIDE**
 
-![High Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/thermistor_position_high.png)
+![High Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/thermistor_position_high.png)
 
 **THERMISTOR_LOW_SIDE**
 
-![Low Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/thermistor_position_low.png)
+![Low Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/thermistor_position_low.png)
 
 The example above stands for the hardware composition below:
 
-![High Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/NinjaLAMP_Arduino/images/example_circuit.png)
+![High Side](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/example_circuit.png)
 
 **Thermistors (Well & Air)**
 
