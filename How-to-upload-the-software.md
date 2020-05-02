@@ -12,6 +12,15 @@ You can also just download the ZIP archive and expand it. [Download ZIP](https:/
 
 NinjaLAMP's repository contains various editions of NinjaLAMP. The source files of NinjaLAMP Arduino are stored in `arduino/NinjaLAMP_Arduino` directory and the main Arduino file is `arduino/NinjaLAMP_Arduino/NinjaLAMP_Arduino.ino`. Open it with Arduino IDE.
 
+# Import PID library
+
+Install 'PID' library.
+
+![](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/arduino_lib.png)
+
+
+![](https://raw.githubusercontent.com/hisashin/NinjaLAMP/master/images/arduino_lib_manager.png)
+
 # Connect your Arduino board
 
 Connect your Arduino board to your PC.
