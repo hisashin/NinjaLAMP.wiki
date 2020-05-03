@@ -1,0 +1,1 @@
+NinjaLAMP supports thermal profiles with multiple temperature stages.
