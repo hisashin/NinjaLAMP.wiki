@@ -72,15 +72,9 @@ pinMode(FINISHED_LED, OUTPUT);
 ```
 4. Add LED control just below the line `core.loop();`.
 ```
-if (core.getStageElapsedTime() > 0) {
-  // Holding
-  digitalWrite(STATUS_LED, HIGH);
+if (isFinished) {
+  digitalWrite(FINISHED_LED, HIGH);
 } else {
-  // Ramping
-  if (ledOn)
-    digitalWrite(STATUS_LED, HIGH);
-  else
-    digitalWrite(STATUS_LED, LOW);
+  digitalWrite(FINISHED_LED, LOW);
 }
-ledOn = !ledOn; // Invert the value of ledOn
 ```
