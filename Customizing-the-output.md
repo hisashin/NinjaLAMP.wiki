@@ -30,6 +30,8 @@ You can customize the output by modifying these lines. If you need to use other 
 ## Example : Status LED (Heating, cooling or holding)
 In this example, a status LED is added to the device. It blinks while the well is heating or cooling and keeps lit while it's holding. 
 
+[Youtube](https://www.youtube.com/embed/-yzfcY1v2wY)
+
 1. Connect a LED to an unused pin.
 2. Define the pin (In the example below, LED is connected to Arduino's D9 pin.)
 ```
